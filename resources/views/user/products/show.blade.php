@@ -30,7 +30,7 @@
                         <img
                             src="{{ asset('storage/' . $product->gambar) }}"
                             alt="{{ $product->nama_produk }}"
-                            class="detail-image"
+                            class="detail-image" 
                         >
                     @else
                         <div class="detail-no-image">
@@ -41,8 +41,6 @@
                 </div>
 
                 <div class="detail-info">
-
-                    <p class="detail-label">SELUNÉ COLLECTION</p>
 
                     <h2>{{ $product->nama_produk }}</h2>
 

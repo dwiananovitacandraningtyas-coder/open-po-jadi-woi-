@@ -2959,3 +2959,8 @@ tbody tr:last-child td {
 .login-back:hover {
     background-color: #f3e4d3;
 }
+
+.detail-image {
+    width: 400px;
+    height: 400px;
+}
